@@ -1,0 +1,23 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Streamlit secrets & local config
+.streamlit/secrets.toml
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated runtime reports (keep .gitkeep)
+reports/*
+!reports/.gitkeep
